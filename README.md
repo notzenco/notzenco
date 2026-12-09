@@ -1,6 +1,6 @@
 <a href="https://zenco.cc"><img src="https://github.com/notzenco/notzenco/raw/main/assets/banner.svg" alt="Zenco: security tooling, coding agents and privacy software" width="100%"></a>
 
-I'm a security engineer studying computer science and data science in Australia. I build security tools and local-first software in Rust, TypeScript and Swift. I also run [Umbra](https://github.com/umbra-me), a small privacy-focused software studio.
+I'm a security engineer in Australia, studying computer science and data science. I build security tools and local-first software in Rust, TypeScript and Swift, and run [Umbral](https://github.com/umbral-au), the studio behind [Umbra](https://github.com/umbra-me).
 
 ### Projects
 
@@ -19,9 +19,9 @@ I'm a security engineer studying computer science and data science in Australia.
 
 | Project | Issue | Advisory | Fixed in |
 |---|---|---|---|
-| [lettre](https://github.com/lettre/lettre) | Header injection via CR/LF in header names | [GHSA-78ph-rwjq-v9cp](https://github.com/lettre/lettre/security/advisories/GHSA-78ph-rwjq-v9cp) | 0.11.26 |
-| [reqwest-ssrf-guard](https://github.com/walf443/reqwest-ssrf-guard) | Cloud metadata and IPv6 bypasses in `deny_local_network` | [GHSA-35wc-4f6q-j88j](https://github.com/walf443/reqwest-ssrf-guard/security/advisories/GHSA-35wc-4f6q-j88j) | Pending release |
-| [ureq](https://github.com/algesten/ureq) | Body limit bypass with compressed responses | [#1231](https://github.com/algesten/ureq/pull/1231) | 3.5.2 |
+| [lettre](https://github.com/lettre/lettre) | CR/LF header injection | [GHSA-78ph-rwjq-v9cp](https://github.com/lettre/lettre/security/advisories/GHSA-78ph-rwjq-v9cp) | 0.11.26 |
+| [reqwest-ssrf-guard](https://github.com/walf443/reqwest-ssrf-guard) | Metadata and IPv6 SSRF bypasses | [GHSA-35wc-4f6q-j88j](https://github.com/walf443/reqwest-ssrf-guard/security/advisories/GHSA-35wc-4f6q-j88j) | Pending release |
+| [ureq](https://github.com/algesten/ureq) | Body limit bypass via compression | [#1231](https://github.com/algesten/ureq/pull/1231) | 3.5.2 |
 
 ### Contributions
 
