@@ -2,38 +2,18 @@
 
 I'm a security engineer studying computer science and data science in Australia. I build security tools and local-first software in Rust, TypeScript and Swift. I also run [Umbra](https://github.com/umbra-me), a small privacy-focused software studio.
 
-### Umbra
+### Projects
 
-<a href="https://github.com/umbra-me/axio"><img src="https://github.com/notzenco/notzenco/raw/main/assets/card-axio.svg" alt="axio: a minimal, fast coding agent" width="49%"></a>
-<a href="https://github.com/umbra-me"><img src="https://github.com/notzenco/notzenco/raw/main/assets/card-umbra-me.svg" alt="Umbra: privacy-focused software studio" width="49%"></a>
-
-### Agent security
-
-<a href="https://github.com/notzenco/sentinel"><img src="https://github.com/notzenco/notzenco/raw/main/assets/card-sentinel.svg" alt="sentinel: security scanner for AI agents" width="49%"></a>
-<a href="https://github.com/notzenco/agent-tripwire"><img src="https://github.com/notzenco/notzenco/raw/main/assets/card-agent-tripwire.svg" alt="agent-tripwire: honeytokens for coding agents" width="49%"></a>
-<a href="https://github.com/notzenco/mcp-firewall"><img src="https://github.com/notzenco/notzenco/raw/main/assets/card-mcp-firewall.svg" alt="mcp-firewall: policy proxy for MCP traffic" width="49%"></a>
-<a href="https://github.com/notzenco/agent-replay"><img src="https://github.com/notzenco/notzenco/raw/main/assets/card-agent-replay.svg" alt="agent-replay: replay and export coding-agent sessions" width="49%"></a>
-
-### Security & systems
-
-<a href="https://github.com/notzenco/fathom"><img src="https://github.com/notzenco/notzenco/raw/main/assets/card-fathom.svg" alt="fathom: coverage-guided ELF fuzzer" width="49%"></a>
-<a href="https://github.com/notzenco/phantom"><img src="https://github.com/notzenco/notzenco/raw/main/assets/card-phantom.svg" alt="phantom: code protector" width="49%"></a>
-<a href="https://github.com/notzenco/cloak"><img src="https://github.com/notzenco/notzenco/raw/main/assets/card-cloak.svg" alt="cloak: encrypted steganography" width="49%"></a>
-<a href="https://github.com/notzenco/metascrub"><img src="https://github.com/notzenco/notzenco/raw/main/assets/card-metascrub.svg" alt="metascrub: strip identifying metadata from files" width="49%"></a>
-<a href="https://github.com/notzenco/labs"><img src="https://github.com/notzenco/notzenco/raw/main/assets/card-labs.svg" alt="labs: vulnerable and fixed program pairs with exploit drivers and walkthroughs" width="49%"></a>
-<a href="https://github.com/notzenco/pass-man"><img src="https://github.com/notzenco/notzenco/raw/main/assets/card-pass-man.svg" alt="pass-man: early end-to-end encrypted password manager" width="49%"></a>
-
-### Data science
-
-<a href="https://github.com/notzenco/agent-behaviour-study"><img src="https://github.com/notzenco/notzenco/raw/main/assets/card-agent-behaviour-study.svg" alt="agent-behaviour-study: how often coding agents read or leak credentials" width="49%"></a>
-<a href="https://github.com/notzenco/log-anomaly"><img src="https://github.com/notzenco/notzenco/raw/main/assets/card-log-anomaly.svg" alt="log-anomaly: host log anomaly detection" width="49%"></a>
-<a href="https://github.com/notzenco/wordle-solver"><img src="https://github.com/notzenco/notzenco/raw/main/assets/card-wordle-solver.svg" alt="wordle-solver: solver, benchmark and model-eval harness" width="49%"></a>
-
-### Apps
-
-<a href="https://github.com/notzenco/downpour"><img src="https://github.com/notzenco/notzenco/raw/main/assets/card-downpour.svg" alt="downpour: multi-connection, resumable download manager" width="49%"></a>
-<a href="https://github.com/notzenco/sotto"><img src="https://github.com/notzenco/notzenco/raw/main/assets/card-sotto.svg" alt="sotto: early on-device dictation for the Mac" width="49%"></a>
-<a href="https://github.com/notzenco/lodestar-releases"><img src="https://github.com/notzenco/notzenco/raw/main/assets/card-lodestar.svg" alt="lodestar: macOS launcher and utilities, not yet released" width="49%"></a>
+| Project | What it does | Stack |
+|---|---|---|
+| [egress-guard](https://github.com/notzenco/egress-guard) | SSRF protection for outbound requests | Rust |
+| [mcp-firewall](https://github.com/notzenco/mcp-firewall) | Policy proxy that blocks dangerous MCP traffic | Rust |
+| [agent-tripwire](https://github.com/notzenco/agent-tripwire) | Honeytokens that alert when a coding agent touches them | Rust |
+| [sentinel](https://github.com/notzenco/sentinel) | Security scanner for AI apps, prompts and MCP servers | Rust |
+| [fathom](https://github.com/notzenco/fathom) | Coverage-guided fuzzer for ELF binaries | C |
+| [labs](https://github.com/notzenco/labs) | Vulnerable and fixed program pairs with exploits | Python |
+| [axio](https://github.com/axio-sh/axio) | Minimal, fast coding agent | Rust |
+| [agent-behaviour-study](https://github.com/notzenco/agent-behaviour-study) | How often coding agents read or leak credentials | Python |
 
 ### Security advisories
 
@@ -51,12 +31,9 @@ I'm a security engineer studying computer science and data science in Australia.
 | [T3 Code](https://github.com/pingdotgg/t3code) | Retryable MCP-over-ACP disconnects | [#33069](https://github.com/pingdotgg/t3code/pull/33069) |
 | [openidconnect-rs](https://github.com/ramosbugs/openidconnect-rs) | Panic on wrong-length HMAC signatures | [#263](https://github.com/ramosbugs/openidconnect-rs/pull/263) |
 
-### More
+**More:** [phantom](https://github.com/notzenco/phantom) · [cloak](https://github.com/notzenco/cloak) · [metascrub](https://github.com/notzenco/metascrub) · [agent-replay](https://github.com/notzenco/agent-replay) · [pass-man](https://github.com/notzenco/pass-man) · [downpour](https://github.com/notzenco/downpour) · [sotto](https://github.com/notzenco/sotto) · [lodestar](https://github.com/notzenco/lodestar-releases) · [log-anomaly](https://github.com/notzenco/log-anomaly) · [wordle-solver](https://github.com/notzenco/wordle-solver) · [static-ip-fix-windows](https://github.com/notzenco/static-ip-fix-windows) · [until](https://github.com/notzenco/until) · [awaynote](https://github.com/notzenco/awaynote) · [dsa](https://github.com/notzenco/dsa) · [language-benches](https://github.com/notzenco/language-benches)
 
-- **Tools:** [`static-ip-fix-windows`](https://github.com/notzenco/static-ip-fix-windows)
-- **Apps:** [`until`](https://github.com/notzenco/until) · [`awaynote`](https://github.com/notzenco/awaynote)
-- **Learning:** [`dsa`](https://github.com/notzenco/dsa) · [`language-benches`](https://github.com/notzenco/language-benches)
-- **Stack:** Rust · TypeScript · Swift · Go · C · Python
+**Stack:** Rust · TypeScript · Swift · Go · C · Python
 
 ---
 
