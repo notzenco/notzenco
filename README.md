@@ -32,6 +32,16 @@ I'm a security engineer in Australia, studying computer science and data science
 | [T3 Code](https://github.com/pingdotgg/t3code) | Retryable MCP-over-ACP disconnects | [#33069](https://github.com/pingdotgg/t3code/pull/33069) |
 | [openidconnect-rs](https://github.com/ramosbugs/openidconnect-rs) | Panic on wrong-length HMAC signatures | [#263](https://github.com/ramosbugs/openidconnect-rs/pull/263) |
 
+### Writing
+
+| Post | About |
+|---|---|
+| [Fuzzing binaries you can't recompile](https://zenco.cc/logbook/fuzzing-without-source) | How fathom gets coverage without source |
+| [Encrypting the strings in an ELF](https://zenco.cc/logbook/encrypting-strings-in-an-elf) | How phantom hides string literals |
+| [The homepage is a binary](https://zenco.cc/logbook/the-homepage-is-a-binary) | The entropy map behind zenco.cc |
+
+More on the [logbook](https://zenco.cc/logbook).
+
 **More:** [phantom](https://github.com/notzenco/phantom) · [cloak](https://github.com/notzenco/cloak) · [metascrub](https://github.com/notzenco/metascrub) · [agent-replay](https://github.com/notzenco/agent-replay) · [pass-man](https://github.com/notzenco/pass-man) · [downpour](https://github.com/notzenco/downpour) · [sotto](https://github.com/notzenco/sotto) · [lodestar](https://github.com/notzenco/lodestar-releases) · [log-anomaly](https://github.com/notzenco/log-anomaly) · [wordle-solver](https://github.com/notzenco/wordle-solver) · [static-ip-fix-windows](https://github.com/notzenco/static-ip-fix-windows) · [until](https://github.com/notzenco/until) · [awaynote](https://github.com/notzenco/awaynote) · [dsa](https://github.com/notzenco/dsa) · [language-benches](https://github.com/notzenco/language-benches)
 
 **Stack:** Rust · TypeScript · Swift · Go · C · Python
