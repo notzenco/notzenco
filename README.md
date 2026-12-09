@@ -40,6 +40,7 @@ I'm a security engineer studying computer science and data science in Australia.
 - [lettre](https://github.com/lettre/lettre): [reported and fixed header injection through CR/LF in header names](https://github.com/lettre/lettre/security/advisories/GHSA-78ph-rwjq-v9cp) (GHSA-78ph-rwjq-v9cp, fixed in 0.11.26)
 - [ureq](https://github.com/algesten/ureq): [apply body limits after all decoding](https://github.com/algesten/ureq/pull/1231)
 - [T3 Code](https://github.com/pingdotgg/t3code): [faster Linux startup without `hostnamectl` waits](https://github.com/pingdotgg/t3code/pull/33068) · [retryable MCP-over-ACP disconnects](https://github.com/pingdotgg/t3code/pull/33069)
+- [Search](https://github.com/driceroland/Search): [stop Developer Tools from quitting the browser when a page logs a very large number](https://github.com/driceroland/Search/pull/2301)
 - [openidconnect-rs](https://github.com/ramosbugs/openidconnect-rs): [reported and tested a panic on wrong-length HMAC signatures](https://github.com/ramosbugs/openidconnect-rs/pull/263)
 
 ### More
