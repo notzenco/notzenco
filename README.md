@@ -20,6 +20,7 @@ I'm a security engineer studying computer science and data science in Australia.
 | Project | Issue | Advisory | Fixed in |
 |---|---|---|---|
 | [lettre](https://github.com/lettre/lettre) | Header injection via CR/LF in header names | [GHSA-78ph-rwjq-v9cp](https://github.com/lettre/lettre/security/advisories/GHSA-78ph-rwjq-v9cp) | 0.11.26 |
+| [reqwest-ssrf-guard](https://github.com/walf443/reqwest-ssrf-guard) | Cloud metadata and IPv6 bypasses in `deny_local_network` | [GHSA-35wc-4f6q-j88j](https://github.com/walf443/reqwest-ssrf-guard/security/advisories/GHSA-35wc-4f6q-j88j) | Pending release |
 | [ureq](https://github.com/algesten/ureq) | Body limit bypass with compressed responses | [#1231](https://github.com/algesten/ureq/pull/1231) | 3.5.2 |
 
 ### Contributions
