@@ -27,6 +27,10 @@ I'm a security engineer in Australia, studying computer science and data science
 
 | Project | Change | PR |
 |---|---|---|
+| [hyper-util](https://github.com/hyperium/hyper-util) | Return `WriteZero` when `write_all` makes no progress | [#359](https://github.com/hyperium/hyper-util/pull/359) |
+| [hyper-util](https://github.com/hyperium/hyper-util) | Match IP addresses with `NO_PROXY=*` | [#360](https://github.com/hyperium/hyper-util/pull/360) |
+| [hyper-util](https://github.com/hyperium/hyper-util) | Reject oversized SOCKS5 credentials | [#361](https://github.com/hyperium/hyper-util/pull/361) |
+| [hyper-util](https://github.com/hyperium/hyper-util) | Ignore trailing dots in `NO_PROXY` hostnames | [#362](https://github.com/hyperium/hyper-util/pull/362) |
 | [Search](https://github.com/driceroland/Search) | Developer Tools crash on large numbers | [#2301](https://github.com/driceroland/Search/pull/2301) |
 | [T3 Code](https://github.com/pingdotgg/t3code) | Faster Linux startup without `hostnamectl` waits | [#33068](https://github.com/pingdotgg/t3code/pull/33068) |
 | [T3 Code](https://github.com/pingdotgg/t3code) | Retryable MCP-over-ACP disconnects | [#33069](https://github.com/pingdotgg/t3code/pull/33069) |
