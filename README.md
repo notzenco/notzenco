@@ -26,6 +26,7 @@ I build coding agents, write systems software in Rust and reverse engineer binar
 
 | Project | Issue | Advisory | Fixed in |
 |---|---|---|---|
+| [Envoy Gateway](https://github.com/envoyproxy/gateway) | Cross-tenant exposure of TLS private keys and OIDC client secrets via xDS | [GHSA-f4q8-qv6f-hp9j](https://github.com/envoyproxy/gateway/security/advisories/GHSA-f4q8-qv6f-hp9j) | 1.9.5, 1.10.1 |
 | [lettre](https://github.com/lettre/lettre) | CR/LF header injection | [GHSA-78ph-rwjq-v9cp](https://github.com/lettre/lettre/security/advisories/GHSA-78ph-rwjq-v9cp) | 0.11.26 |
 | [reqwest-ssrf-guard](https://github.com/walf443/reqwest-ssrf-guard) | Metadata and IPv6 SSRF bypasses | [GHSA-35wc-4f6q-j88j](https://github.com/walf443/reqwest-ssrf-guard/security/advisories/GHSA-35wc-4f6q-j88j) | 0.3.0 |
 | [ureq](https://github.com/algesten/ureq) | Body limit bypass via compression | [#1231](https://github.com/algesten/ureq/pull/1231) | 3.5.2 |
