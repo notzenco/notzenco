@@ -8,9 +8,10 @@ I build coding agents, write systems software in Rust and reverse engineer binar
 |---|---|---|
 | [egress-guard](https://github.com/notzenco/egress-guard) | A library that checks where outbound HTTP requests connect. [How it works](https://zenco.cc/logbook/egress-guard) | Rust |
 | [Fathom](https://github.com/notzenco/fathom) | A coverage-guided fuzzer for x86-64 ELF binaries. [Build notes](https://zenco.cc/logbook/fuzzing-without-source) | C |
+| [bytewhy](https://github.com/notzenco/binary-reproducibility) | A tool that explains why two builds differ by tracing changed bytes to sections and debug fields in ELF and Mach-O binaries | Rust |
 | [log-anomaly](https://github.com/notzenco/log-anomaly) | A study of how three models rank unusual events in host logs. [Results on synthetic data](https://github.com/notzenco/log-anomaly/blob/main/REPORT.md) | Python |
 | [mcp-firewall](https://github.com/notzenco/mcp-firewall) | A policy proxy for messages between coding agents and MCP servers | Rust |
-| [Axio](https://github.com/umbral-au/axio) | A terminal coding agent. [Project site](https://axio.sh) | Rust |
+| [Axio](https://github.com/umbral-au/axio) | A terminal coding agent with a native macOS workspace that keeps edits and terminal sessions separate for each project. [Project site](https://axio.sh) | Rust |
 | [Sotto](https://github.com/notzenco/sotto) | On-device dictation for macOS. [The 300 ms before a keypress](https://zenco.cc/logbook/before-the-keypress) | Swift |
 
 ### Merged contributions
@@ -20,6 +21,7 @@ I build coding agents, write systems software in Rust and reverse engineer binar
 | [ureq](https://github.com/algesten/ureq) | Apply response size limits after decoding and accept responses exactly at the limit | [#1231](https://github.com/algesten/ureq/pull/1231) |
 | [hyper-util](https://github.com/hyperium/hyper-util) | Return `WriteZero` when a write makes no progress, handle proxy exclusions and validate SOCKS5 field lengths | [#359](https://github.com/hyperium/hyper-util/pull/359) · [#360](https://github.com/hyperium/hyper-util/pull/360) · [#361](https://github.com/hyperium/hyper-util/pull/361) · [#362](https://github.com/hyperium/hyper-util/pull/362) |
 | [T3 Code](https://github.com/pingdotgg/t3code) | Remove a Linux startup delay and allow failed MCP disconnects to be retried | [#33068](https://github.com/pingdotgg/t3code/pull/33068) · [#33069](https://github.com/pingdotgg/t3code/pull/33069) |
+| [Search](https://github.com/driceroland/Search) | Prevent a crash when Developer Tools displays integers outside the `Int64` range | [#2301](https://github.com/driceroland/Search/pull/2301) · [Landed as `ac2980a`](https://github.com/driceroland/Search/commit/ac2980a6a306ae7b85f1acc750ad5abb1c1d22a9) |
 | [openidconnect-rs](https://github.com/ramosbugs/openidconnect-rs) | Handle unexpected signature lengths without a panic | [#263](https://github.com/ramosbugs/openidconnect-rs/pull/263) |
 
 ### Security reports
@@ -36,7 +38,6 @@ I build coding agents, write systems software in Rust and reverse engineer binar
 - **Security and research** · [labs](https://github.com/notzenco/labs) · [sentinel](https://github.com/notzenco/sentinel) · [agent-tripwire](https://github.com/notzenco/agent-tripwire) · [agent-behaviour-study](https://github.com/notzenco/agent-behaviour-study) · [phantom](https://github.com/notzenco/phantom) · [cloak](https://github.com/notzenco/cloak) · [metascrub](https://github.com/notzenco/metascrub) · [pass-man](https://github.com/notzenco/pass-man)
 - **Developer tools** · [agent-replay](https://github.com/notzenco/agent-replay) · [downpour](https://github.com/notzenco/downpour) · [lodestar](https://github.com/notzenco/lodestar-releases) · [language-benches](https://github.com/notzenco/language-benches) · [dsa](https://github.com/notzenco/dsa)
 - **Apps and utilities** · [wordle-solver](https://github.com/notzenco/wordle-solver) · [static-ip-fix-windows](https://github.com/notzenco/static-ip-fix-windows) · [until](https://github.com/notzenco/until) · [awaynote](https://github.com/notzenco/awaynote)
-- **Proposed fix** · [Search](https://github.com/driceroland/Search) · [Developer Tools crash on large numbers](https://github.com/driceroland/Search/pull/2301)
 
 [Read the logbook](https://zenco.cc/logbook) · [The homepage is a binary](https://zenco.cc/logbook/the-homepage-is-a-binary) · [Encrypting the strings in an ELF](https://zenco.cc/logbook/encrypting-strings-in-an-elf)
 
