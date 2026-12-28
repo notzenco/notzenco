@@ -33,6 +33,7 @@ I build coding agents, write systems software in Rust and reverse engineer binar
 | [pgx](https://github.com/jackc/pgx) | Row injection through a length overflow in `CopyFrom` | [GHSA-6h54-xp68-7vc5](https://github.com/jackc/pgx/security/advisories/GHSA-6h54-xp68-7vc5) | 5.14.0 |
 | [reqwest-ssrf-guard](https://github.com/walf443/reqwest-ssrf-guard) | Metadata and IPv6 SSRF bypasses | [GHSA-35wc-4f6q-j88j](https://github.com/walf443/reqwest-ssrf-guard/security/advisories/GHSA-35wc-4f6q-j88j) | 0.3.0 |
 | [ureq](https://github.com/algesten/ureq) | Body limit bypass via compression | [#1231](https://github.com/algesten/ureq/pull/1231) | 3.5.2 |
+| [verdaccio](https://github.com/verdaccio/verdaccio) | Access to restricted packages through `dist.tarball` | [GHSA-jjr9-mxvg-prvc](https://github.com/verdaccio/verdaccio/security/advisories/GHSA-jjr9-mxvg-prvc) | 6.11.6, 7.2.1 |
 
 ### More work
 
