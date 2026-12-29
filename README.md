@@ -28,6 +28,7 @@ I build coding agents, write systems software in Rust and reverse engineer binar
 
 | Project | Issue | Advisory | Fixed in |
 |---|---|---|---|
+| [adbkit](https://github.com/DeviceFarmer/adbkit) | Access to other devices through the TCP-USB bridge, and a denial of service before login | [GHSA-4vvw-hvmh-hf7j](https://github.com/DeviceFarmer/adbkit/security/advisories/GHSA-4vvw-hvmh-hf7j) · [GHSA-6q92-fgh8-vvmw](https://github.com/DeviceFarmer/adbkit/security/advisories/GHSA-6q92-fgh8-vvmw) | 4.3.1 |
 | [Envoy Gateway](https://github.com/envoyproxy/gateway) | Cross-tenant exposure of TLS private keys and OIDC client secrets via xDS · [Write-up](https://zenco.cc/logbook/envoy-gateway-tenant-isolation) | [GHSA-f4q8-qv6f-hp9j](https://github.com/envoyproxy/gateway/security/advisories/GHSA-f4q8-qv6f-hp9j) | 1.9.5, 1.10.1 |
 | [lettre](https://github.com/lettre/lettre) | CR/LF header injection | [GHSA-78ph-rwjq-v9cp](https://github.com/lettre/lettre/security/advisories/GHSA-78ph-rwjq-v9cp) | 0.11.26 |
 | [pgx](https://github.com/jackc/pgx) | Row injection through a length overflow in `CopyFrom` | [GHSA-6h54-xp68-7vc5](https://github.com/jackc/pgx/security/advisories/GHSA-6h54-xp68-7vc5) | 5.14.0 |
